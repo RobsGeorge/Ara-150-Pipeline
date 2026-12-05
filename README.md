@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Dataset License](https://img.shields.io/badge/Corpus-CC--BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-[![HuggingFace](https://img.shields.io/badge/🤗%20Dataset-Ara--150-orange)][(https://anonymous-hf.com/a/7xrop0f8user/)]
+[![HuggingFace](https://img.shields.io/badge/🤗%20Dataset-Ara--150-orange)[(https://anonymous-hf.com/a/7xrop0f8user/)
 [![Tests](https://img.shields.io/badge/G2P%20tests-118%2F118%20passing-brightgreen)]()
 [![Python](https://img.shields.io/badge/tested%20with-Python%203.13-blue)]()
 
