@@ -1,4 +1,4 @@
-# Scripts behind the AJSE paper
+# Scripts behind the paper
 
 Scripts that produce every number and data-bearing table of *Rule-Based Phonemization for
 Arabic Dialects: A Grapheme-to-Phoneme Framework* from the engine and the data in `g2p/`.
