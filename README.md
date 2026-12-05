@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Dataset License](https://img.shields.io/badge/Corpus-CC--BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-[![HuggingFace](https://img.shields.io/badge/🤗%20Dataset-Ara--150-orange)](https://huggingface.co/datasets/robsgeorge/Ara_150_Multi_Dialect_TTS)
+[![HuggingFace](https://img.shields.io/badge/🤗%20Dataset-Ara--150-orange)][(https://anonymous-hf.com/a/7xrop0f8user/)]
 [![Tests](https://img.shields.io/badge/G2P%20tests-118%2F118%20passing-brightgreen)]()
 [![Python](https://img.shields.io/badge/tested%20with-Python%203.13-blue)]()
 
@@ -171,13 +171,6 @@ both annotators with the adjudicated result and error details (`judgments_150.cs
 and the seven workbooks with the free-text notes removed (see its README). Result: 122 of 150
 sentences judged correct (81.3%, 95% Wilson interval 74.3-86.8), Cohen's kappa 0.79.
 
-## Version used in the AJSE paper
-
-The results of *Rule-Based Phonemization for Arabic Dialects: A Grapheme-to-Phoneme Framework* were produced with engine
-commit `c9fd7c0`. Release **v1.6.1** (https://doi.org/10.5281/zenodo.23985063) contains this
-engine unchanged, together with the human-evaluation judgments and the scripts that regenerate
-every number and table of the paper (`paper/`). Later commits on `main` may change the engine's
-output.
 
 ## Dataset download
 
@@ -185,60 +178,14 @@ The corpus (audio + metadata) is hosted on Hugging Face:
 
 ```python
 from datasets import load_dataset
-ds = load_dataset("robsgeorge/Ara_150_Multi_Dialect_TTS", split="train")
+ds = load_dataset("anonymous-hf.com/a/7xrop0f8user/", split="train")
 ```
 
 Or download metadata only:
 ```python
 from huggingface_hub import hf_hub_download
-path = hf_hub_download(repo_id="robsgeorge/Ara_150_Multi_Dialect_TTS",
+path = hf_hub_download(repo_id="https://anonymous-hf.com/a/7xrop0f8user/",
                        filename="master_metadata.csv", repo_type="dataset")
-```
-
----
-
-## Citation
-
-If you use Ara-150 or AraForge in your research, please cite:
-
-```bibtex
-@article{basily2026ara150,
-  author    = {Robeir Basily and Cherif Salama and Mahmoud Khalil},
-  title     = {{Ara-150}: A Large-Scale Multi-Dialect {A}rabic Speech Corpus
-               and Reproducible Processing Pipeline for Text-to-Speech Research},
-  journal   = {Language Resources and Evaluation},
-  year      = {2026},
-  note      = {In submission. Dataset: https://doi.org/10.5281/zenodo.20452142,
-               https://huggingface.co/datasets/robsgeorge/Ara_150_Multi_Dialect_TTS}
-}
-
-@article{basily2026phonemization,
-  author    = {Robeir Basily and Cherif Salama and Mahmoud Khalil},
-  title     = {Rule-Based Phonemization for {A}rabic Dialects: A
-               Grapheme-to-Phoneme Framework},
-  journal   = {Arabian Journal for Science and Engineering},
-  year      = {2026},
-  note      = {In submission}
-}
-
-@misc{basily2026g2p_v161,
-  author    = {Robeir Basily and Cherif Salama and Mahmoud Khalil},
-  title     = {{Ara-150-Pipeline}: AraForge pipeline and dialect-aware {A}rabic G2P engine},
-  version   = {1.6.1},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23985063},
-  url       = {https://doi.org/10.5281/zenodo.23985063}
-}
-
-@misc{basily2026ara150data,
-  author    = {Robeir Basily and Cherif Salama and Mahmoud Khalil},
-  title     = {{Ara-150}: A multi-dialect {A}rabic text-to-speech corpus [Data set]},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.20452142},
-  url       = {https://doi.org/10.5281/zenodo.20452142}
-}
 ```
 
 ---
@@ -269,5 +216,3 @@ Takedown requests: open a GitHub issue or contact the corresponding author.
   are released under anonymous annotator codes only.
 
 ---
-
-*Ain Shams University, Cairo, Egypt · robeir.samir@eng.asu.edu.eg*
